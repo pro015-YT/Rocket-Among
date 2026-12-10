@@ -1133,7 +1133,7 @@ window.musTest=()=>({ctx:!!MC,state:MC&&MC.state,fail,g:gn&&gn.gain.value})})();
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import {getAuth,createUserWithEmailAndPassword,signInWithEmailAndPassword,signOut,onAuthStateChanged,updateProfile} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {getFirestore,doc,getDoc,setDoc} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-const firebaseConfig={apiKey:"AIzaSyDZlk0HVzNhhxAD4uDV5xftbnlwUPm-Mdg",authDomain:"rocket-among-c8194.firebaseapp.com",projectId:"rocket-among-c8194",storageBucket:"rocket-among-c8194.firebasestorage.app",messagingSenderId:"289181208299",appId:"1:289181208299:web:da1e40508325ef30fd38ae",measurementId:"G-BQ0BQ636VC"};
+const firebaseConfig={apiKey:"AIzaSyC-nGCm6xJIXyhmH2Oi_rJpl0mar6w9Ef8",authDomain:"rocket-among-c8194.firebaseapp.com",projectId:"rocket-among-c8194",storageBucket:"rocket-among-c8194.firebasestorage.app",messagingSenderId:"289181208299",appId:"1:289181208299:web:da1e40508325ef30fd38ae",measurementId:"G-BQ0BQ636VC"};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
 let cur=null,tmr=null,ready=false;
 const E=m=>({'name-taken':'Este nombre está en uso','auth/invalid-email':'Correo no v\u00e1lido','auth/weak-password':'La contrase\u00f1a debe tener al menos 6 caracteres','auth/email-already-in-use':'Ese correo ya tiene cuenta','auth/invalid-credential':'Correo o contrase\u00f1a incorrectos','auth/missing-password':'Escribe la contrase\u00f1a','auth/network-request-failed':'Sin conexi\u00f3n'}[m]||'No se pudo completar. Int\u00e9ntalo de nuevo.');
